@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lexo | Kişisel Web Sitem</title>
+  <meta name="description" content="Lexo'nun kişisel internet sitesi.">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0b1020;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+    }
+    header {
+      padding: 25px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #202a40;
+    }
+    .logo { font-size: 25px; font-weight: bold; color: #65a9ff; }
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      margin-left: 22px;
+    }
+    .hero {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 30px;
+    }
+    .tag {
+      color: #65a9ff;
+      border: 1px solid #31547d;
+      padding: 9px 17px;
+      border-radius: 30px;
+      margin-bottom: 25px;
+    }
+    h1 { font-size: clamp(42px, 7vw, 75px); margin-bottom: 20px; }
+    h1 span { color: #65a9ff; }
+    .hero p {
+      color: #aab6ca;
+      font-size: 18px;
+      max-width: 550px;
+      line-height: 1.8;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 30px;
+      background: #3988ed;
+      color: white;
+      padding: 14px 25px;
+      border-radius: 9px;
+      text-decoration: none;
+    }
+    footer {
+      text-align: center;
+      padding: 25px;
+      color: #75839b;
+      border-top: 1px solid #202a40;
+    }
+    @media(max-width: 600px) {
+      header { padding: 20px; }
+      nav a { margin-left: 10px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">LEXO.</div>
+    <nav>
+      <a href="#home">Ana Sayfa</a>
+      <a href="#about">Hakkımda</a>
+      <a href="#contact">İletişim</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="tag">Kişisel Web Sitem</div>
+    <h1>Merhaba, Ben <span>Lexo.</span></h1>
+    <p>Kendi dünyamı, ilgi alanlarımı ve projelerimi paylaştığım kişisel internet siteme hoş geldin.</p>
+    <a href="#about" class="button">Beni Tanı</a>
+  </section>
+
+  <section class="hero" id="about" style="min-height:45vh">
+    <h1>Hakkımda</h1>
+    <p>Buraya kendini, ilgi alanlarını ve yaptığın çalışmaları tanıtabilirsin.</p>
+  </section>
+
+  <section class="hero" id="contact" style="min-height:35vh">
+    <h1>İletişim</h1>
+    <p>Benimle iletişime geçmek için sosyal medya hesaplarımı ziyaret edebilirsin.</p>
+  </section>
+
+  <footer>© 2026 Lexo. Tüm hakları saklıdır.</footer>
+</body>
+</html>
